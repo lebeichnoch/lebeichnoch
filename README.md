@@ -16,10 +16,6 @@ Kurz und direkt: ich entwickle Web‑Tools, betreibe Discord‑Projekte und baue
 - [tldcheck.de](https://tldcheck.de) - TLD / Domain‑Checks
 - [infyno.xyz](https://infyno.xyz) - Experimente & kleine Dienste
 
-🔔 **Discord / Team-Status**
-
-[![Discord Status](https://01api.legendarylounge.de/team/919707130985078814)](https://01api.legendarylounge.de/team/919707130985078814)
-
 ✉️ **Kontakt**
 
 - Erwähnung / Kontakt: [@einpole](https://github.com/einpole)
