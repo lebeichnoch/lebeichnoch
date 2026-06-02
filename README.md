@@ -1,16 +1,27 @@
-## Hi there 👋
 
-<!--
-**lebeichnoch/lebeichnoch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## Hi - ich bin Nick 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Kurz und direkt: ich entwickle Web‑Tools, betreibe Discord‑Projekte und baue saubere, praktische Lösungen.
+
+💻 **Was ich mache**
+
+- Developer - Web, Tools, kleine Services
+- Portfolio: [nobusatoru.de](https://nobusatoru.de)
+
+🔧 **Projekte (Auswahl)**
+
+- [Legendary Lounge](https://legendarylounge.de) - Community & Discord‑Projekt
+- [subdomain.lol](https://subdomain.lol) - Subdomain‑Tools
+- [tldcheck.de](https://tldcheck.de) - TLD / Domain‑Checks
+- [infyno.xyz](https://infyno.xyz) - Experimente & kleine Dienste
+
+🔔 **Discord / Team-Status**
+
+[![Discord Status](https://01api.legendarylounge.de/team/919707130985078814)](https://01api.legendarylounge.de/team/919707130985078814)
+
+✉️ **Kontakt**
+
+- Erwähnung / Kontakt: [@einpole](https://github.com/einpole)
+- Portfolio: [nobusatoru.de](https://nobusatoru.de)
+
